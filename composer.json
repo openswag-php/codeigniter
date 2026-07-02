@@ -1,0 +1,49 @@
+{
+    "name": "openswag/codeigniter",
+    "description": "CodeIgniter 4 module for OpenSwag — OpenAPI 3.0 documentation with interactive Scalar UI",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["codeigniter", "codeigniter4", "openapi", "swagger", "documentation", "scalar"],
+    "require": {
+        "php": "^8.1",
+        "openswag/core": "^1.0|dev-master"
+    },
+    "require-dev": {
+        "codeigniter4/framework": "^4.4",
+        "pestphp/pest": "^2.0|^3.0",
+        "phpunit/phpunit": "^10.0|^11.0"
+    },
+    "suggest": {
+        "codeigniter4/framework": "The framework this module plugs into (^4.4)"
+    },
+    "autoload": {
+        "psr-4": {
+            "OpenSwag\\CodeIgniter\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "OpenSwag\\CodeIgniter\\Tests\\": "tests/"
+        }
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../core",
+            "options": {
+                "symlink": true
+            }
+        }
+    ],
+    "scripts": {
+        "test": "pest"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
