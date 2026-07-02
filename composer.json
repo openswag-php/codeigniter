@@ -10,6 +10,7 @@
     },
     "require-dev": {
         "codeigniter4/framework": "^4.4",
+        "openswag/conformance": "*",
         "pestphp/pest": "^2.0|^3.0",
         "phpunit/phpunit": "^10.0|^11.0"
     },
@@ -26,10 +27,22 @@
             "OpenSwag\\CodeIgniter\\Tests\\": "tests/"
         }
     },
+    "extra": {
+        "branch-alias": {
+            "dev-master": "1.x-dev"
+        }
+    },
     "repositories": [
         {
             "type": "path",
             "url": "../core",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "../conformance",
             "options": {
                 "symlink": true
             }
