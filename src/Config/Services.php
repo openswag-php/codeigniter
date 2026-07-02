@@ -25,10 +25,15 @@ class Services extends BaseService
         }
 
         $config = config(OpenSwag::class);
+        $converter = static::openswagConverter();
 
         $generator = new SpecGenerator(ConfigTransformer::toArray($config));
+        $generator->setSchemaRegistry($converter->getRegistry());
         $generator->setRouteProvider(
-            CodeIgniterRouteProvider::fromRouteCollection(static::routes()),
+            CodeIgniterRouteProvider::fromRouteCollection(
+                static::routes(),
+                new \OpenSwag\Core\AttributeReader($converter),
+            ),
         );
 
         return $generator;
