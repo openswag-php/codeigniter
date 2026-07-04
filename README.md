@@ -1,7 +1,7 @@
 # openswag/codeigniter
 
 CodeIgniter 4 module for OpenSwag — OpenAPI 3.0 documentation with an
-interactive Scalar UI. Supports CI 4.4+ on PHP 8.1+.
+interactive Scalar UI. Supports CI 4.4+ on PHP 8.2+.
 
 ## Install
 
